@@ -1,0 +1,317 @@
+/* From Uiverse.io by chase2k25 */ 
+*{
+  margin: 0;
+  padding: 0;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  background-image: url(../images/chatgptbackgym.png);
+  font-size: 18px;
+}
+@media all and (max-width: 768px){
+body{
+  font-size: 16px;
+}.menu{ 
+  flex-direction: column;
+}
+
+}
+:root{
+  --base-clr:#171717;
+
+}
+@font-face {
+  font-family: "paragym";
+  src: url(../fonts/Sriracha/Sriracha-Regular.ttf);
+}
+  *{
+    font-family: "paragym",sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+.nav{
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  background-color: hsl(0, 0%, 0.10%);
+  opacity: 0.7;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.listanav{
+  display: flex;
+  margin: 1rem;
+  text-align: end;
+
+}
+.listanav li{
+  list-style: none;
+  margin: 2rem;
+  margin-right:2em ;
+  font-family: sans-serif;
+}.listanav a{
+ text-decoration: none;
+  color: white;
+}
+.listanav a:hover{
+   color: #f8be00;
+   background-color: #d451c396;
+   padding-left: 1em;
+   padding-right: 1em;
+   border-radius: 0.5rem;
+ }
+
+ .tituloYtexto li{
+  display: flex;
+  color: #FCDC22;
+  text-decoration: none;
+ }
+.textointroduccion{
+  padding: 5%;
+  margin: 5%;
+}
+.textointroduccion li{
+  margin: 10px;
+}
+  
+  
+  @keyframes rotation_9018 {
+    0% {
+      transform: rotate(0deg);
+    }
+  
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+.logo{
+  height: 17px;
+  width: 17px;
+}
+  .sectionplanes > div{
+    display: inline-flex;
+margin: 20px;
+padding: 30px;
+  }
+  * {box-sizing:border-box}
+
+  /* Slideshow container */
+  .slideshow-container {
+    width: 90%;
+    position: relative;
+    margin: auto;
+  }
+  
+  /* Hide the images by default */
+  .mySlides {
+    display: none;
+  }
+  
+  /* Next & previous buttons */
+  .prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+  }
+  
+  /* Position the "next button" to the right */
+  .next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+  }
+  
+  /* On hover, add a black background color with a little bit see-through */
+  .prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+  }
+  
+  /* Caption text */
+  .text {
+    color: #f2f2f2;
+    font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* Number text (1/3 etc) */
+  .numbertext {
+    font-size: 18px;
+    color: #f8be00;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+  }
+  
+  /* The dots/bullets/indicators */
+  .dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+  }
+  
+  .active, .dot:hover {
+    background-color: #717171;
+  }
+  
+  /* Fading animation */
+  .fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+  }
+  
+  @keyframes fade {
+    from {opacity: .4}
+    to {opacity: 1}
+  }
+  button{
+    text-align: justify;
+  }
+  #contactos{
+    background-color: var(--base-clr);
+    color: white;
+    width: 100%;
+    min-width: 60%;
+    display: inline-block;
+  }
+.contenedorfooter{
+  width: 100%;
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  margin: 2em;
+}
+  footer > section{
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    margin-right: 2em;
+  }
+  #contactos aside{
+    display: flex;
+
+  }
+  #contactos h4{
+    margin-bottom: 1rem;
+  }
+  .descripcion h4{
+    margin-bottom: 1rem;
+  }
+  .tituloYtexto h2{
+text-decoration: none;
+  }section{
+    height: 60%;
+    width: 60%;
+  }
+  .card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    border: solid 2px #d451c396;
+    border-radius: 1em;
+    padding: 3.5px;
+  }
+  
+  .price {
+    color: green;
+    font-size: 22px;
+
+  }
+  
+  .card button {
+    border-radius: 1em;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+  }
+  
+  .card button:hover {
+    opacity: 0.7;
+  }
+  #cardplanes{
+    width: 90%;
+    text-align:center;
+    margin: 5%;
+    display: inline-flex;
+
+  }
+  #cardplanes div {
+    width: 90%;
+    margin: 2rem;
+  }
+
+td{
+  color: white;
+  margin: 1em;
+  padding: 1em;
+}
+th{
+  color: white;
+}
+.tablahorarios{
+  text-align: end;
+  width: 100%;
+  display: fixed;
+background-color:black;
+opacity: 0.8;
+border: 2px solid #d451c396;
+border-radius: 1em;
+padding: 1%;
+}
+tbody{
+  text-align: center;
+  max-width: 100%;
+  min-width: 50%;
+}
+thead{
+  text-align: center;
+  max-width: 100%;
+  min-width: 50%;
+}
+th{
+  max-width: 100%;
+  min-width: 50%;
+}
+td{
+  max-width: 100%;
+  min-width: 50%;
+}
+#horarios{
+height: 100%;
+min-width: 50%;
+  text-align: end;
+}
+
+.trdias th{
+  background-color: #FCDC22;
+  width: auto;
+}
