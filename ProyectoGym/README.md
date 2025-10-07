@@ -1,11 +1,1 @@
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
-# Proyecto-Final-1-a-o-ISFT-177---Gimnasio
+Read-me IDK
